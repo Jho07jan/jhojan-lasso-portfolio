@@ -490,7 +490,7 @@ export default function Home() {
           <SectionTitle
             eyebrow="Contacto"
             title="Disponible para pasantías, roles creativos junior y proyectos freelance."
-            description="El camino más rápido es por email. Añade el LinkedIn real, Behance y archivo de CV cuando estén listos."
+            description="Si tienes alguna propuesta de proyecto, duda o quieres que colaboremos, puedes escribirme directamente por correo o a través del formulario."
           />
           <motion.div
             className="glass-panel rounded-2xl p-6"
